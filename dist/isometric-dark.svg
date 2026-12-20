@@ -16,9 +16,6 @@
     </style>
   </defs>
 
-  <!-- Card Background -->
-  <rect x="0.5" y="0.5" width="879" height="519" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-
   <!-- 3D Isometric Contribution Graph -->
   <g id="isometric-graph" shape-rendering="geometricPrecision">
     <polygon points="136.3,104.79 148,110.64 148,127.85 136.3,122" fill="#005c2a"/><polygon points="148,110.64 159.7,104.79 159.7,122 148,127.85" fill="#004a22"/><polygon points="148,98.94 159.7,104.79 148,110.64 136.3,104.79" fill="#006d32"/>
@@ -391,7 +388,7 @@
   <!-- Contributions Summary (Top-Right) -->
   <g class="font-sans" transform="translate(468, 24)">
     <text x="0" y="14" class="section-title">Contributions</text>
-    <rect x="0" y="24" width="376" height="96" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <rect x="0" y="24" width="376" height="96" rx="8" fill="none" stroke="#30363d" stroke-width="1"/>
 
     <!-- Total -->
     <g transform="translate(18, 60)">
@@ -423,7 +420,7 @@
   <!-- Streaks Summary (Bottom-Left) -->
   <g class="font-sans" transform="translate(36, 356)">
     <text x="0" y="14" class="section-title">Streaks</text>
-    <rect x="0" y="24" width="292" height="96" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <rect x="0" y="24" width="292" height="96" rx="8" fill="none" stroke="#30363d" stroke-width="1"/>
 
     <!-- Longest streak -->
     <g transform="translate(18, 60)">

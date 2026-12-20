@@ -1,8 +1,6 @@
 const THEMES = {
   light: {
-    bg: '#ffffff',
-    border: '#d0d7de',
-    cardBg: '#ffffff',
+    cardBg: 'none',
     cardBorder: '#d0d7de',
     title: '#1f2328',
     label: '#1f2328',
@@ -11,9 +9,7 @@ const THEMES = {
     levels: ['#ebedf0', '#9be9a8', '#40c463', '#30a14e', '#216e39']
   },
   dark: {
-    bg: '#0d1117',
-    border: '#30363d',
-    cardBg: '#0d1117',
+    cardBg: 'none',
     cardBorder: '#30363d',
     title: '#e6edf3',
     label: '#e6edf3',
@@ -137,9 +133,6 @@ export function renderIsometricSvg(weeks, stats, themeName = 'light') {
       .avg-muted { fill: ${theme.muted}; }
     </style>
   </defs>
-
-  <!-- Card Background -->
-  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="10" fill="${theme.bg}" stroke="${theme.border}" stroke-width="1"/>
 
   <!-- 3D Isometric Contribution Graph -->
   <g id="isometric-graph" shape-rendering="geometricPrecision">
