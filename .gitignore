@@ -1,0 +1,11 @@
+# Reference repository (not part of this project)
+isometric-contributions/
+
+# Dependencies & environment
+node_modules/
+.env
+.env.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db

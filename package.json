@@ -1,0 +1,14 @@
+{
+  "name": "isometric-profile",
+  "version": "1.0.0",
+  "description": "Automated 3D isometric GitHub contribution graph SVG generator for GitHub Profile READMEs",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "generate": "node src/index.js",
+    "generate:demo": "node src/index.js --demo"
+  }
+}
